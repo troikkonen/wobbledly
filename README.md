@@ -1,5 +1,7 @@
 # Wobbledly
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A squishy merge game that runs in the browser on WebGPU.
 
 **Play it:** https://wobbledly.netlify.app
